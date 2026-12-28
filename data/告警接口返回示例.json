@@ -1,0 +1,29 @@
+[
+  {
+    "alertKey": "EXAMPLE-ALERT-001",
+    "sproject": "用户系统",
+    "ip/microservice": "example-user-file-checker",
+    "createTime": "2026-10-23 08:06:55",
+    "level": "警告",
+    "status": "已关闭",
+    "summary": "上一日的业务文件尚未下载，请核对文件到达时间与下载计划。"
+  },
+  {
+    "alertKey": "EXAMPLE-ALERT-002",
+    "sproject": "消息系统",
+    "ip/microservice": "example-message-gateway",
+    "createTime": "2026-10-23 04:15:03",
+    "level": "警告",
+    "status": "已关闭",
+    "summary": "示例消息接口出现读取超时，请检查下游服务响应。"
+  },
+  {
+    "alertKey": "EXAMPLE-ALERT-003",
+    "sproject": "库存系统",
+    "ip/microservice": "example-inventory-gateway",
+    "createTime": "2026-10-23 04:15:02",
+    "level": "警告",
+    "status": "已关闭",
+    "summary": "示例库存接口出现转发超时，请核对影响范围与恢复情况。"
+  }
+]

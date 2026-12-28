@@ -1,0 +1,38 @@
+[
+  {
+    "system": "USER",
+    "region": "ROOM_A",
+    "is_abnormal": false,
+    "job_remains": 398,
+    "ignore_detail": ""
+  },
+  {
+    "system": "ORDER",
+    "region": "ROOM_A",
+    "is_abnormal": true,
+    "job_remains": 116,
+    "ignore_detail": "",
+    "abnormal_detail": "失败:EXAMPLE-BATCH-001 EXAMPLE-BATCH-002 逾期未开始:EXAMPLE-BATCH-003 逾期未结束:EXAMPLE-BATCH-004"
+  },
+  {
+    "system": "INVENTORY",
+    "region": "ROOM_A",
+    "is_abnormal": false,
+    "job_remains": 121,
+    "ignore_detail": "EXAMPLE-BATCH-IGNORE-001：维护窗口内忽略告警。\n请按既有登记继续观察。"
+  },
+  {
+    "system": "INVENTORY",
+    "region": "ROOM_B",
+    "is_abnormal": false,
+    "job_remains": 0,
+    "ignore_detail": ""
+  },
+  {
+    "system": "INVENTORY",
+    "region": "ROOM_C",
+    "is_abnormal": true,
+    "job_remains": 0,
+    "ignore_detail": ""
+  }
+]

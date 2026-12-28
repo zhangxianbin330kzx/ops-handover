@@ -1,0 +1,345 @@
+{
+  "preAuditList": [
+    {
+      "orderId": "EXAMPLE-CHANGE-001",
+      "orderType": "CHANGE",
+      "title": "库存核心对账定时任务参数调整",
+      "orderStatus": "预审",
+      "beater": "张三",
+      "executer": "李四",
+      "system": "CIMS",
+      "mode": "AUTO",
+      "total_cost": 45,
+      "actualCostTime": null,
+      "plannedStartTime": "2026-12-14 23:00:00",
+      "plannedEndTime": "2026-12-14 23:45:00",
+      "beginTime": null,
+      "endTime": null,
+      "status": "预审",
+      "basic_info_missing": false,
+      "steps": [
+        {"seq": 1, "name": "预审审批确认", "status": "pending", "mode": "MANUAL", "executor": "张三"},
+        {"seq": 2, "name": "配置备份与停流检查", "status": "pending", "mode": "AUTO", "executor": "自动化引擎"},
+        {"seq": 3, "name": "下发对账定时参数", "status": "pending", "mode": "AUTO", "executor": "自动化引擎"},
+        {"seq": 4, "name": "冒烟验证与收口", "status": "pending", "mode": "AUTO", "executor": "李四"}
+      ]
+    },
+    {
+      "orderId": "EXAMPLE-CHANGE-002",
+      "orderType": "CHANGE",
+      "title": "LMP 订单核心大表 DDL 在线重建复合索引（需高权审批）",
+      "isBigTableDdl": true,
+      "ddlDetail": "t_order_core (1.8亿行) 在线重建复合索引",
+      "involvesHighPrivilege": true,
+      "privilegeOrderId": "EXAMPLE-DB-0001",
+      "orderStatus": "审批中",
+      "beater": "李四",
+      "executer": "王五",
+      "system": "LMP",
+      "mode": "MANUAL",
+      "total_cost": 90,
+      "actualCostTime": null,
+      "plannedStartTime": "2026-12-14 01:00:00",
+      "plannedEndTime": "2026-12-14 02:30:00",
+      "beginTime": null,
+      "endTime": null,
+      "status": "审批中",
+      "basic_info_missing": false,
+      "steps": [
+        {"seq": 1, "name": "CAB 高危评审通过", "status": "pending", "mode": "MANUAL", "executor": "王五"},
+        {"seq": 2, "name": "备库延迟检查与快照", "status": "pending", "mode": "MANUAL", "executor": "王五"},
+        {"seq": 3, "name": "在线重建复合索引", "status": "pending", "mode": "MANUAL", "executor": "王五"},
+        {"seq": 4, "name": "核心交易压测与回滚校验", "status": "pending", "mode": "MANUAL", "executor": "李四"}
+      ]
+    },
+    {
+      "orderId": "EXAMPLE-CHANGE-003",
+      "orderType": "RELEASE",
+      "title": "PAY 银联跨行清算渠道风控规则热发布（V5.1.2）",
+      "involvesUnionpay": true,
+      "orderStatus": "预审",
+      "beater": "王五",
+      "executer": "赵六",
+      "system": "PAY",
+      "mode": "AUTO",
+      "total_cost": 30,
+      "actualCostTime": null,
+      "plannedStartTime": "2026-12-15 00:30:00",
+      "plannedEndTime": "2026-12-15 01:00:00",
+      "beginTime": null,
+      "endTime": null,
+      "status": "预审",
+      "basic_info_missing": false,
+      "steps": [
+        {"seq": 1, "name": "规则包签名校验", "status": "pending", "mode": "AUTO", "executor": "自动化引擎"},
+        {"seq": 2, "name": "DB 机房灰度推送", "status": "pending", "mode": "AUTO", "executor": "自动化引擎"},
+        {"seq": 3, "name": "全量生效与核对", "status": "pending", "mode": "AUTO", "executor": "赵六"}
+      ]
+    }
+  ],
+  "preAuditListCount": 3,
+  "todoCountList": [
+    {
+      "orderId": "EXAMPLE-CHANGE-004",
+      "orderType": "CHANGE",
+      "title": "DPS 调度引擎超时告警阈值调整",
+      "orderStatus": "待实施",
+      "beater": "赵六",
+      "executer": "钱七",
+      "system": "DPS",
+      "mode": "AUTO",
+      "total_cost": 120,
+      "actualCostTime": null,
+      "plannedStartTime": "2026-12-15 00:00:00",
+      "plannedEndTime": "2026-12-15 02:00:00",
+      "beginTime": null,
+      "endTime": null,
+      "status": "待实施",
+      "basic_info_missing": false,
+      "steps": [
+        {"seq": 1, "name": "确认日终跑批完成", "status": "pending", "mode": "MANUAL", "executor": "钱七"},
+        {"seq": 2, "name": "灰度更新阈值配置", "status": "pending", "mode": "AUTO", "executor": "自动化引擎"},
+        {"seq": 3, "name": "全量生效与告警回归", "status": "pending", "mode": "AUTO", "executor": "自动化引擎"}
+      ]
+    },
+    {
+      "orderId": "EXAMPLE-CHANGE-005",
+      "orderType": "CHANGE",
+      "title": "BPC 网关对象存储证书轮换",
+      "orderStatus": "待实施",
+      "beater": "钱七",
+      "executer": "孙八",
+      "system": "BPC",
+      "mode": "AUTO",
+      "total_cost": 30,
+      "actualCostTime": null,
+      "plannedStartTime": "2026-12-14 08:30:00",
+      "plannedEndTime": "2026-12-14 09:00:00",
+      "beginTime": null,
+      "endTime": null,
+      "status": "待实施",
+      "basic_info_missing": false,
+      "steps": [
+        {"seq": 1, "name": "新证书预上传校验", "status": "pending", "mode": "AUTO", "executor": "自动化引擎"},
+        {"seq": 2, "name": "双节点滚动切换证书", "status": "pending", "mode": "AUTO", "executor": "自动化引擎"}
+      ]
+    },
+    {
+      "orderId": "EXAMPLE-CHANGE-006",
+      "orderType": "RELEASE",
+      "title": "DASP 总行实时数仓报表宽表大表 DDL 及 V3.4 发布",
+      "involvesHeadOffice": true,
+      "isBigTableDdl": true,
+      "ddlDetail": "dw_hq_report_daily 宽表新增字段 DDL",
+      "orderStatus": "待实施",
+      "beater": "孙八",
+      "executer": "周九",
+      "system": "DASP",
+      "mode": "AUTO",
+      "total_cost": 60,
+      "actualCostTime": null,
+      "plannedStartTime": "2026-12-15 02:00:00",
+      "plannedEndTime": "2026-12-15 03:00:00",
+      "beginTime": null,
+      "endTime": null,
+      "status": "待实施",
+      "basic_info_missing": false,
+      "steps": [
+        {"seq": 1, "name": "镜像拉取与配置比对", "status": "pending", "mode": "AUTO", "executor": "自动化引擎"},
+        {"seq": 2, "name": "10% 节点发布与冒烟", "status": "pending", "mode": "AUTO", "executor": "自动化引擎"},
+        {"seq": 3, "name": "全量发布与指标验收", "status": "pending", "mode": "AUTO", "executor": "周九"}
+      ]
+    }
+  ],
+  "todoCountListCount": 3,
+  "doingList": [
+    {
+      "orderId": "EXAMPLE-CHANGE-008",
+      "orderType": "RELEASE",
+      "title": "PAY 支付路由灰度发布（总行与网联双活容灾切流 V4.8）",
+      "involvesHeadOffice": true,
+      "involvesNucc": true,
+      "orderStatus": "实施中",
+      "beater": "张三",
+      "executer": "王五",
+      "system": "PAY",
+      "mode": "AUTO",
+      "total_cost": 60,
+      "actualCostTime": 38,
+      "plannedStartTime": "2026-12-14 08:00:00",
+      "plannedEndTime": "2026-12-14 09:00:00",
+      "beginTime": "2026-12-14 08:10:00",
+      "endTime": null,
+      "status": "实施中",
+      "basic_info_missing": false,
+      "steps": [
+        {"seq": 1, "name": "发布前健康检查与备份", "status": "done", "mode": "AUTO", "executor": "自动化引擎", "startTime": "08:10", "endTime": "08:16"},
+        {"seq": 2, "name": "DB 机房 10% 灰度引流", "status": "done", "mode": "AUTO", "executor": "自动化引擎", "startTime": "08:16", "endTime": "08:28"},
+        {"seq": 3, "name": "MP 机房 50% 批次升级", "status": "running", "mode": "AUTO", "executor": "自动化引擎", "startTime": "08:28", "endTime": ""},
+        {"seq": 4, "name": "支付成功率与时延拨测", "status": "pending", "mode": "AUTO", "executor": "王五"},
+        {"seq": 5, "name": "100% 全量切换与观察收口", "status": "pending", "mode": "MANUAL", "executor": "王五"}
+      ]
+    },
+    {
+      "orderId": "EXAMPLE-CHANGE-009",
+      "orderType": "CHANGE",
+      "title": "AUTH 鉴权网关连接池参数调优（生产高权临时审批）",
+      "involvesHighPrivilege": true,
+      "privilegeOrderId": "EXAMPLE-DB-0003",
+      "orderStatus": "实施中",
+      "beater": "李四",
+      "executer": "赵六",
+      "system": "AUTH",
+      "mode": "MANUAL",
+      "total_cost": 40,
+      "actualCostTime": 58,
+      "plannedStartTime": "2026-12-14 07:30:00",
+      "plannedEndTime": "2026-12-14 08:10:00",
+      "beginTime": "2026-12-14 07:35:00",
+      "endTime": null,
+      "status": "实施中",
+      "basic_info_missing": false,
+      "steps": [
+        {"seq": 1, "name": "历史参数基线备份", "status": "done", "mode": "MANUAL", "executor": "赵六", "startTime": "07:35", "endTime": "07:42"},
+        {"seq": 2, "name": "灰度节点重载连接池", "status": "done", "mode": "MANUAL", "executor": "赵六", "startTime": "07:42", "endTime": "08:05"},
+        {"seq": 3, "name": "核心登录接口压测验证", "status": "running", "mode": "MANUAL", "executor": "赵六", "startTime": "08:05", "endTime": ""},
+        {"seq": 4, "name": "全量推送与监控观察", "status": "pending", "mode": "MANUAL", "executor": "赵六"}
+      ]
+    }
+  ],
+  "doingListCount": 2,
+  "finishedList": [
+    {
+      "orderId": "EXAMPLE-CHANGE-010",
+      "orderType": "CHANGE",
+      "title": "ACT 总行账务明细大表月度分区 DDL 自动预建",
+      "involvesHeadOffice": true,
+      "isBigTableDdl": true,
+      "ddlDetail": "t_act_ledger (3.2亿行) 月度分区预建",
+      "involvesHighPrivilege": true,
+      "privilegeOrderId": "EXAMPLE-DB-0002",
+      "orderStatus": "已完成",
+      "beater": "钱七",
+      "executer": "自动化引擎",
+      "system": "ACT",
+      "mode": "AUTO",
+      "total_cost": 25,
+      "actualCostTime": 18,
+      "plannedStartTime": "2026-12-14 02:00:00",
+      "plannedEndTime": "2026-12-14 02:25:00",
+      "beginTime": "2026-12-14 02:01:00",
+      "endTime": "2026-12-14 02:19:00",
+      "status": "已完成",
+      "basic_info_missing": false,
+      "steps": [
+        {"seq": 1, "name": "表空间水位预检", "status": "done", "mode": "AUTO", "executor": "自动化引擎", "startTime": "02:01", "endTime": "02:04"},
+        {"seq": 2, "name": "执行分区创建脚本", "status": "done", "mode": "AUTO", "executor": "自动化引擎", "startTime": "02:04", "endTime": "02:15"},
+        {"seq": 3, "name": "元数据校验与收口", "status": "done", "mode": "AUTO", "executor": "自动化引擎", "startTime": "02:15", "endTime": "02:19"}
+      ]
+    },
+    {
+      "orderId": "EXAMPLE-CHANGE-011",
+      "orderType": "CHANGE",
+      "title": "PAY 网联与银联通道限额缓存刷新及健康探针优化",
+      "involvesNucc": true,
+      "involvesUnionpay": true,
+      "orderStatus": "已完成",
+      "beater": "张三",
+      "executer": "自动化引擎",
+      "system": "PAY",
+      "mode": "AUTO",
+      "total_cost": 20,
+      "actualCostTime": 14,
+      "plannedStartTime": "2026-12-14 05:00:00",
+      "plannedEndTime": "2026-12-14 05:20:00",
+      "beginTime": "2026-12-14 05:01:00",
+      "endTime": "2026-12-14 05:15:00",
+      "status": "已完成",
+      "basic_info_missing": false,
+      "steps": [
+        {"seq": 1, "name": "探针配置预校验", "status": "done", "mode": "AUTO", "executor": "自动化引擎", "startTime": "05:01", "endTime": "05:04"},
+        {"seq": 2, "name": "全量下发与缓存预热", "status": "done", "mode": "AUTO", "executor": "自动化引擎", "startTime": "05:04", "endTime": "05:11"},
+        {"seq": 3, "name": "通道健康度验收", "status": "done", "mode": "AUTO", "executor": "自动化引擎", "startTime": "05:11", "endTime": "05:15"}
+      ]
+    },
+    {
+      "orderId": "EXAMPLE-CHANGE-012",
+      "orderType": "RELEASE",
+      "title": "DSI 数据检索接口 V2.9 补丁发布",
+      "orderStatus": "已完成",
+      "beater": "周九",
+      "executer": "自动化引擎",
+      "system": "DSI",
+      "mode": "MANUAL",
+      "total_cost": 35,
+      "actualCostTime": 28,
+      "plannedStartTime": "2026-12-14 03:00:00",
+      "plannedEndTime": "2026-12-14 03:35:00",
+      "beginTime": "2026-12-14 03:02:00",
+      "endTime": "2026-12-14 03:30:00",
+      "status": "已完成",
+      "basic_info_missing": false,
+      "steps": [
+        {"seq": 1, "name": "灰度节点补丁部署", "status": "done", "mode": "MANUAL", "executor": "周九", "startTime": "03:02", "endTime": "03:14"},
+        {"seq": 2, "name": "全量节点生效与查询回归", "status": "done", "mode": "MANUAL", "executor": "周九", "startTime": "03:14", "endTime": "03:30"}
+      ]
+    }
+  ],
+  "finishedListCount": 3,
+  "elseList": [
+    {
+      "orderId": "EXAMPLE-CHANGE-007",
+      "orderType": "CHANGE",
+      "title": "LMP 订单历史归档索引维护",
+      "orderStatus": "取消",
+      "beater": "周九",
+      "executer": "吴十",
+      "system": "LMP",
+      "mode": "AUTO",
+      "total_cost": 20,
+      "actualCostTime": null,
+      "beginTime": null,
+      "endTime": null,
+      "status": "取消",
+      "basic_info_missing": false
+    }
+  ],
+  "elseListCount": 1,
+  "autoStats": {
+    "preAuditList": {
+      "totalCount": 3,
+      "autoCount": 2,
+      "manualCount": 1,
+      "unknownModeCount": 0,
+      "autoPercent": 66.67
+    },
+    "todoCountList": {
+      "totalCount": 3,
+      "autoCount": 3,
+      "manualCount": 0,
+      "unknownModeCount": 0,
+      "autoPercent": 100.0
+    },
+    "doingList": {
+      "totalCount": 2,
+      "autoCount": 1,
+      "manualCount": 1,
+      "unknownModeCount": 0,
+      "autoPercent": 50.0
+    },
+    "finishedList": {
+      "totalCount": 3,
+      "autoCount": 2,
+      "manualCount": 1,
+      "unknownModeCount": 0,
+      "autoPercent": 66.67
+    },
+    "elseList": {
+      "totalCount": 1,
+      "autoCount": 1,
+      "manualCount": 0,
+      "unknownModeCount": 0,
+      "autoPercent": 100.0
+    }
+  }
+}

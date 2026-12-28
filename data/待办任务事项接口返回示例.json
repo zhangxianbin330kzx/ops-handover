@@ -1,0 +1,50 @@
+[
+  {
+    "status": "0",
+    "handover_content": "<p>示例主机 192.0.2.10 的 /data/example 分区使用率为 91%，达到 90% 告警阈值。</p><p>已创建清理任务，请下一班跟进空间释放情况。</p>",
+    "handover_by": "张三",
+    "handover_time": "2026-10-26 00:00:00",
+    "handover_alertNo": "EXAMPLE-ALERT-001",
+    "project_id": "EXAMPLE-PROJECT-001",
+    "remark": null,
+    "assignee": "李四",
+    "jira_key": "EXAMPLE-TODO-001",
+    "jira_status": "处理中"
+  },
+  {
+    "status": "0",
+    "handover_content": "<p>库存系统的夜间同步任务 example_inventory_sync 已申请暂停本次运行。请下一班核对恢复计划，并在下一次执行前确认数据准备情况。</p>",
+    "handover_by": "李四",
+    "handover_time": "2026-10-27 00:00:00",
+    "handover_alertNo": null,
+    "project_id": "EXAMPLE-PROJECT-002",
+    "remark": null,
+    "assignee": "王五",
+    "jira_key": "EXAMPLE-TODO-002",
+    "jira_status": "待办"
+  },
+  {
+    "status": "0",
+    "handover_content": "<p>[example-user-db] example_users_yyyyMMdd.csv 检查未通过，文件缺失数为 1，检查编号 EXAMPLE-FILE-CHECK-001。</p><p>文件已到达对象存储，但时间跨日导致检查异常。李四将在白班核对检查规则，请跟进处理结果。</p>",
+    "handover_by": "张三",
+    "handover_time": "2026-10-28 00:00:00",
+    "handover_alertNo": null,
+    "project_id": "EXAMPLE-PROJECT-003",
+    "remark": null,
+    "assignee": "赵六",
+    "jira_key": "EXAMPLE-TODO-003",
+    "jira_status": "待办"
+  },
+  {
+    "status": "0",
+    "handover_content": "<p>[2026-10-28 00:20:00 - 2026-10-28 00:25:00] example-user-batch 出现 ERROR 日志：IllegalStateException: Failed to execute CommandLineRunner。日志主题为 example-user-events，任务实例为 example-user-batch-job-001。</p><p>用户系统每日同步批次 EXAMPLE-BATCH-001 执行异常。</p><p>重跑已完成，王五将在白班排查首次失败原因，请继续跟进。</p>",
+    "handover_by": "李四",
+    "handover_time": "2026-10-28 00:00:00",
+    "handover_alertNo": null,
+    "project_id": "EXAMPLE-PROJECT-004",
+    "remark": null,
+    "assignee": "钱七",
+    "jira_key": "EXAMPLE-TODO-004",
+    "jira_status": "待办"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "APP1": {
+    "system_name": "示例交易系统",
+    "autoSwitch": true,
+    "ROOM-A": "64.5",
+    "ROOM-C": "35.5"
+  },
+  "APP2": {
+    "system_name": "示例支付系统",
+    "autoSwitch": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "day_shift": [
+    {
+      "teamName": "运维团队-值班调度",
+      "userName": "张三",
+      "userAccount": "example_user_01",
+      "mobilePhone": "00000000000"
+    },
+    {
+      "teamName": "运维团队-值班A岗",
+      "userName": "李四",
+      "userAccount": "example_user_02",
+      "mobilePhone": "00000000000"
+    }
+  ],
+  "night_shift": [
+    {
+      "teamName": "运维团队-值班调度",
+      "userName": "王五",
+      "userAccount": "example_user_03",
+      "mobilePhone": "00000000000"
+    },
+    {
+      "teamName": "运维团队-值班A岗",
+      "userName": "赵六",
+      "userAccount": "example_user_04",
+      "mobilePhone": "00000000000"
+    }
+  ]
+}

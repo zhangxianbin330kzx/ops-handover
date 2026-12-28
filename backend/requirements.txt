@@ -1,0 +1,5 @@
+# Existing runtime baseline, not an instruction to upgrade the server.
+# Transitive versions and requests/idna mismatch: docs/environment.md.
+Flask==1.0.2
+requests==2.19.1
+gunicorn==20.0.4

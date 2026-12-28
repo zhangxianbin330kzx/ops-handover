@@ -1,0 +1,12 @@
+[
+  {
+    "system": "报表系统",
+    "region": "示例区域A",
+    "rule_name": "接口耗时",
+    "rule_type": "应用-性能监控",
+    "analyse_status": "异常",
+    "affiliated_person": "张三",
+    "check_time": "2026-10-26 09:38:08",
+    "check_result": "\\n<font color=\"red\">ServiceName=example-report-service|endpointName=POST:/api/reports/search|value=6200.0|预警阈值>5000</font>\\n"
+  }
+]

@@ -1,0 +1,3 @@
+# Separate development validation only; do not apply to the server.
+-r requirements.txt
+pytest==7.4.4

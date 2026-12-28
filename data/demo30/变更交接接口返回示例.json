@@ -1,0 +1,227 @@
+{
+  "preAuditList": [
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-001",
+      "orderStatus": "预审",
+      "beater": "张三",
+      "executer": "李四",
+      "system": "报表系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-002",
+      "orderStatus": "预审",
+      "beater": "李四",
+      "executer": "王五",
+      "system": "用户系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-003",
+      "orderStatus": "预审",
+      "beater": "王五",
+      "executer": "赵六",
+      "system": "消息系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-004",
+      "orderStatus": "预审",
+      "beater": "张三",
+      "executer": "张三",
+      "system": "库存系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-005",
+      "orderStatus": "预审",
+      "beater": "李四",
+      "executer": "李四",
+      "system": "文件系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-006",
+      "orderStatus": "预审",
+      "beater": "王五",
+      "executer": "王五",
+      "system": "订单系统"
+    }
+  ],
+  "todoCountList": [
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-007",
+      "orderStatus": "待实施",
+      "beater": "张三",
+      "executer": "赵六",
+      "system": "报表系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-008",
+      "orderStatus": "待实施",
+      "beater": "李四",
+      "executer": "张三",
+      "system": "用户系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-009",
+      "orderStatus": "待实施",
+      "beater": "王五",
+      "executer": "李四",
+      "system": "消息系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-010",
+      "orderStatus": "待实施",
+      "beater": "张三",
+      "executer": "王五",
+      "system": "库存系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-011",
+      "orderStatus": "待实施",
+      "beater": "李四",
+      "executer": "赵六",
+      "system": "文件系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-012",
+      "orderStatus": "待实施",
+      "beater": "王五",
+      "executer": "张三",
+      "system": "订单系统"
+    }
+  ],
+  "doingList": [
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-013",
+      "orderStatus": "实施中",
+      "beater": "张三",
+      "executer": "李四",
+      "system": "报表系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-014",
+      "orderStatus": "实施中",
+      "beater": "李四",
+      "executer": "王五",
+      "system": "用户系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-015",
+      "orderStatus": "实施中",
+      "beater": "王五",
+      "executer": "赵六",
+      "system": "消息系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-016",
+      "orderStatus": "实施中",
+      "beater": "张三",
+      "executer": "张三",
+      "system": "库存系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-017",
+      "orderStatus": "实施中",
+      "beater": "李四",
+      "executer": "李四",
+      "system": "文件系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-018",
+      "orderStatus": "实施中",
+      "beater": "王五",
+      "executer": "王五",
+      "system": "订单系统"
+    }
+  ],
+  "finishedList": [
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-019",
+      "orderStatus": "已完成",
+      "beater": "张三",
+      "executer": "赵六",
+      "system": "报表系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-020",
+      "orderStatus": "已完成",
+      "beater": "李四",
+      "executer": "张三",
+      "system": "用户系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-021",
+      "orderStatus": "已完成",
+      "beater": "王五",
+      "executer": "李四",
+      "system": "消息系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-022",
+      "orderStatus": "已完成",
+      "beater": "张三",
+      "executer": "王五",
+      "system": "库存系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-023",
+      "orderStatus": "已完成",
+      "beater": "李四",
+      "executer": "赵六",
+      "system": "文件系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-024",
+      "orderStatus": "已完成",
+      "beater": "王五",
+      "executer": "张三",
+      "system": "订单系统"
+    }
+  ],
+  "elseList": [
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-025",
+      "orderStatus": "取消",
+      "beater": "张三",
+      "executer": "李四",
+      "system": "报表系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-026",
+      "orderStatus": "取消",
+      "beater": "李四",
+      "executer": "王五",
+      "system": "用户系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-027",
+      "orderStatus": "取消",
+      "beater": "王五",
+      "executer": "赵六",
+      "system": "消息系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-028",
+      "orderStatus": "取消",
+      "beater": "张三",
+      "executer": "张三",
+      "system": "库存系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-029",
+      "orderStatus": "取消",
+      "beater": "李四",
+      "executer": "李四",
+      "system": "文件系统"
+    },
+    {
+      "orderId": "【联调模拟】DEMO-CHG-20261029-030",
+      "orderStatus": "取消",
+      "beater": "王五",
+      "executer": "王五",
+      "system": "订单系统"
+    }
+  ],
+  "preAuditListCount": 6,
+  "todoCountListCount": 6,
+  "doingListCount": 6,
+  "finishedListCount": 6,
+  "elseListCount": 6
+}
